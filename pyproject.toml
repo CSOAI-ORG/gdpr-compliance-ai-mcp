@@ -4,7 +4,7 @@ build-backend = "hatchling.build"
 
 [project]
 name = "gdpr-compliance-ai-mcp"
-version = "1.1.16"
+version = "1.1.17"
 readme = "README.md"
 description = "GDPR measurement for AI agents. Processing classification, lawful basis assessment, DPIA generator. Measurement, not certification. By CSOAI Ltd (Council of AI)."
 license = {file = "LICENSE"}
@@ -28,6 +28,7 @@ packages = ["."]
 only-include = ["server.py", "auth_middleware.py", "mcp2026_shim.py"]
 
 [project.scripts]
+gdpr-compliance-ai-mcp = "server:main"
 gdpr_compliance_ai_mcp = "server:main"
 
 [tool.pytest.ini_options]
