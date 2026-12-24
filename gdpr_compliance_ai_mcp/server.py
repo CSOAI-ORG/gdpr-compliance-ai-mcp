@@ -25,11 +25,11 @@ from typing import Optional
 from mcp.server.mcpserver import MCPServer as FastMCP  # mcp 2.x: FastMCP renamed MCPServer
 import sys, os
 sys.path.insert(0, os.path.expanduser("~/clawd/meok-labs-engine/shared"))
-from auth_middleware import check_access
+from .auth_middleware import check_access
 
 # Tier authentication (connects to Stripe subscriptions)
 try:
-    from auth_middleware import get_tier_from_api_key, Tier, TIER_LIMITS
+    from .auth_middleware import get_tier_from_api_key, Tier, TIER_LIMITS
     AUTH_AVAILABLE = True
 except ImportError:
     AUTH_AVAILABLE = False  # Runs without auth in dev mode

@@ -17,7 +17,7 @@ sys.path.insert(0, os.getcwd())
 
 from starlette.requests import Request
 from starlette.responses import JSONResponse, Response
-from server import mcp as mcp_server
+from .server import mcp as mcp_server
 
 
 SERVICE_NAME = os.path.basename(os.getcwd())
@@ -90,7 +90,7 @@ if __name__ == "__main__":
     # through it. Refs: MIGRATION_NOTE.md, MCP_2026_WIRE_MIGRATION_PLAN_2026-10-07.md.
     import uvicorn
 
-    from mcp2026_shim import WIRE_2026, ShimASGI, ShimConfig
+    from .mcp2026_shim import WIRE_2026, ShimASGI, ShimConfig
 
     HOST = os.environ.get("MCP_HOST", "0.0.0.0")
     PORT = int(os.environ.get("MCP_PORT", os.environ.get("PORT", "8000")))
