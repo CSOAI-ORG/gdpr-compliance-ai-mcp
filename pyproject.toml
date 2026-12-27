@@ -24,8 +24,7 @@ Homepage = "https://csoai.org"
 Repository = "https://github.com/CSOAI-ORG/gdpr-compliance-ai-mcp"
 
 [tool.hatch.build.targets.wheel]
-packages = ["."]
-only-include = ["server.py", "auth_middleware.py", "mcp2026_shim.py"]
+packages = ["gdpr_compliance_ai_mcp"]
 
 [project.scripts]
 gdpr-compliance-ai-mcp = "gdpr_compliance_ai_mcp.server:main"
