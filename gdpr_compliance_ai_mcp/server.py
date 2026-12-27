@@ -365,7 +365,7 @@ def classify_processing(
     automated_decision_making: bool = False,
     large_scale: bool = False,
     caller: str = "anonymous",
-    tier: str = "free", api_key: str = "") -> str:
+    tier: str = "free", api_key: str = "") -> dict:
     """Classify data processing activities per GDPR articles. Determines which
     GDPR articles apply, whether a DPIA is required, special category processing
     status, and automated decision-making obligations.
@@ -488,7 +488,7 @@ def lawful_basis_assessment(
     relationship_with_data_subject: str = "customer",
     ai_processing: bool = True,
     caller: str = "anonymous",
-    tier: str = "free", api_key: str = "") -> str:
+    tier: str = "free", api_key: str = "") -> dict:
     """Determine the appropriate lawful basis for processing under GDPR Article 6.
     Evaluates all 6 lawful bases with AI-specific considerations and recommends
     the most appropriate basis with supporting rationale.
@@ -646,7 +646,7 @@ def dpia_generator(
     third_party_sharing: bool = False,
     international_transfers: bool = False,
     caller: str = "anonymous",
-    tier: str = "free", api_key: str = "") -> str:
+    tier: str = "free", api_key: str = "") -> dict:
     """Generate a Data Protection Impact Assessment per GDPR Article 35.
     Produces a structured DPIA with necessity assessment, risk evaluation,
     and mitigation measures. Required before high-risk AI processing begins.
@@ -816,7 +816,7 @@ def rights_request_handler(
     ai_system_involved: bool = True,
     request_details: str = "",
     caller: str = "anonymous",
-    tier: str = "free", api_key: str = "") -> str:
+    tier: str = "free", api_key: str = "") -> dict:
     """Handle data subject rights requests under GDPR Articles 15-22.
     Provides step-by-step guidance for responding to access, rectification,
     erasure, restriction, portability, objection, and automated decision-making
@@ -968,7 +968,7 @@ def breach_notification(
     detection_timestamp: str = "",
     ai_system_involved: bool = False,
     caller: str = "anonymous",
-    tier: str = "free", api_key: str = "") -> str:
+    tier: str = "free", api_key: str = "") -> dict:
     """Assess breach severity and notification requirements under GDPR Articles
     33-34 (72-hour rule). Determines whether supervisory authority and data
     subject notification is required, and generates the notification content.
@@ -1137,7 +1137,7 @@ def crosswalk_to_eu_ai_act(
     gdpr_articles: Optional[list[str]] = None,
     focus_area: str = "all",
     caller: str = "anonymous",
-    tier: str = "free", api_key: str = "") -> str:
+    tier: str = "free", api_key: str = "") -> dict:
     """Map GDPR requirements to EU AI Act obligations. Shows where GDPR
     compliance satisfies, complements, or creates tension with EU AI Act
     requirements. Essential for organizations deploying AI in the EU that
